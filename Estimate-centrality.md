@@ -34,7 +34,7 @@ Centrality can be estimated for any kind of genomic regions, which for simplicit
 
 ####  Grouping
 
-The centrality estimates described in (3) are based on the fact that GPSeq captures restriction events falling nearby a cutsite. Thus, during the analysis cutsites are grouped together if the sequencing depth is not high enough to reach a single-cutsite resolution (i.e., if the cutsites in a condition are not enough populated with reads). In this case, the unit of measure of GPSeq are not the single-cutsites, but the grouped sites instead.
+The [centrality metrics](Centrality-metrics) are based on the fact that GPSeq captures restriction events falling nearby a cutsite. Thus, during the analysis cutsites are grouped together if the sequencing depth is not high enough to reach a single-cutsite resolution (i.e., if the cutsites in a condition are not enough populated with reads). In this case, the unit of measure of GPSeq are not the single-cutsites, but the grouped sites instead.
 
 Given a reachable resolution ![R] (in bp) at the current sequencing depth, we can group cutsites in non-overlapping ![R] bp regions. The formulas for a group are the same as for a genomic region; for example:
 
