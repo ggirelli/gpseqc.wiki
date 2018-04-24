@@ -75,8 +75,8 @@ Thus:
 [ktrange1]: http://chart.apis.google.com/chart?cht=tx&chl=0{\leq}K(\tau_1,\tau_2)\leq\frac{n{\cdot}(n-1)}{2}
 [ncombs]: http://chart.apis.google.com/chart?cht=tx&chl=(n{\cdot}(n-1))/2
 [Ktdef2]: http://chart.apis.google.com/chart?cht=tx&chl=K(\tau_1,\tau_2)=\sum_{\{i,j\}\in\mathbb{P}}\left[{\overline{K}_{i,j}(\tau_1,\tau_2)\cdot}\right]
-[Kdef1]: http://chart.apis.google.com/chart?cht=tx&chl=\overline{K}_{i,j}(\tau_1,\tau_2)=\left\{\begin{array}{cc}1&\operatorname{if\quad}(\tau_1(i)<\tau_1(j)\wedge\tau_2(i)>\tau_2(j))\vee(\tau_1(i)>\tau_1(j)\wedge\tau_2(i)<\tau_2(j))\\0&\operatorname{if\quad}(\tau_1(i)<\tau_1(j)\wedge\tau_2(i)<\tau_2(j))\vee(\tau_1(i)>\tau_1(j)\wedge\tau_2(i)>\tau_2(j))\\\end{array}\right.
-[Kwdef1]: http://mathurl.com/y98v6h2q
+[Kdef1]: http://mathurl.com/y98v6h2q.png
+[Kwdef1]: http://chart.apis.google.com/chart?cht=tx&chl=K_w(\tau_1,\tau_2)=\sum_{\{i,j\}\in\mathbb{P}}\left[{\overline{K}_{i,j}(\tau_1,\tau_2){\cdot}\frac{\sum_{x=1}^2\left(\frac{|\tau_x^v(i)-\tau_x^v(j)|}{\min{(\tau_x^v(i),\tau_x^v(j))}}\right)}{2}}\right]
 [ktrange2]: http://chart.apis.google.com/chart?cht=tx&chl=0{\leq}K_w\leq\frac{1}{2}\sum_{\{i,j\}\in\mathbb{P}}\left[{\sum_{x=1}^2\left(\frac{|\tau_x^v(i)-\tau_x^v(j)|}{\min{(\tau_x^v(i),\tau_x^v(j))}}\right)}\right]
 [Dndef]: http://chart.apis.google.com/chart?cht=tx&chl=D_n(x)=\sum_{\{i,j\}\in\mathbb{P}}{|\tau_x^v(i)-\tau_x^v(j)|}
 [DNdef2]: http://chart.apis.google.com/chart?cht=tx&chl=D_N(x)=\left\{\begin{array}{cc}1&\operatorname{if\quad}D_n(x)=0\\D_n(x)&\operatorname{if\quad}D_n(x)\ne0\\\end{array}\right.
