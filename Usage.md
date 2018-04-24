@@ -1,7 +1,9 @@
 #### Estimate centrality
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores vero dolor maxime error delectus veritatis magnam dicta ab ipsam illum, quod aperiam unde velit modi voluptatem magni voluptatibus animi soluta.
+The `gpseqc_estimate` script allows to estimate regional nuclear centrality based on a multi-condition GPSeq experiment. Run `gpseqc_estimate -h` for more details.
 
 #### Compare ranks
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid consequuntur iure deserunt assumenda dolor animi tempore harum quisquam, voluptas, quidem ullam neque explicabo! Fugiat molestias magnam nesciunt eligendi, architecto commodi?
+The `gpseqc_compare` script allows to compare different regional centrality ranks. Run `gpseqc_estimate -h` for more details.
+
+**NOTE: the `gpseqc_compare` script is not available yet. Please, use the old `gpseqc_compare_legacy` script instead (more info with `-h`).**

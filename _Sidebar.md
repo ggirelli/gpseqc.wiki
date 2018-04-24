@@ -6,5 +6,6 @@
     - [Compare ranks](Compare-ranks)
 * [Installation](Install)
 * [Usage](Usage)
+* [Contributing](Contributing)
 * [Contributing Guidelines](https://ggirelli.github.io/gpseq_ce/contributing)
 * [Code of conduct](https://ggirelli.github.io/gpseq_ce/code_of_conduct)
