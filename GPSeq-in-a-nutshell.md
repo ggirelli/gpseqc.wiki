@@ -1,4 +1,4 @@
-##### Data description
+## Data description
 
 Let's focus on a GPSeq experiment ![E] comprising ![n+1] conditions ![D]:
 
@@ -12,7 +12,7 @@ Depending on the restriction enzyme, e.g., 4 bp or 6 bp cutter, cutsites are mor
 
 Also, notice that each cutsite can have up to ![N_C(D_i)] reads as, after de-duplication, a read represents a digestion event occurring in one cell.
 
-#### Probability of restriction
+### Probability of restriction
 
 Let's define a genomic region ![wdef] located on chromosome ![c] between the genomic coordinates ![f] \(first) and ![l] \(last). Taking into account that GPSeq captures restriction events, and that we focus only on restricted cutsite, we can define the probability of digesting ![w] as:
 
@@ -36,7 +36,7 @@ Additionally, we degine a **non-empty cutsite** as a cutsite with at least a map
 
 ![NRcond]
 
-#### Restriction event count: average and variance
+### Restriction event count: average and variance
 
 Let's consider a genomic region ![w] comprising ![k] units (single/grouped-cutsites, see 2.d), we can define a mean (![E]) and variance (![V]) of the restriction events count in the units of the window.
 
