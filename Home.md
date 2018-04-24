@@ -7,3 +7,13 @@ The **GPSeq** technique uses a restriction enzyme to cut, with different probabi
 Imaging is generally used as a validation step, to verify that restriction was properly performed and that growing rings of digestion were generated (confirmed by STED). On the other hand, information on the restricted regions sequence can is obtained through sequencing.
 
 Usually, a GPSeq experiment consists of a series of conditions in which the restriction happens with increasing probability towards the nuclear center. Thus, a non-trivial challenge is to estimate the radial position of a genomic locus or region in a nucleus.
+
+#### Documentation
+
+Use the sidebar on the right to navigate `gpseqc` docs!
+
+* **[Introduction](Home)** to go back to this page.
+* **[Background](GPSeq-in-a-nutshell)** contains the mathematical background of the pipeline.
+* **[Installation](Install)** for how to setup and maintain the pipeline on your local computer.
+* **[Usage](Usage)** for instructions on how to run the scripts included in `gpseqc`.
+* **[Contributing](Contributing)** on how to contribute to `gpseqc`.
