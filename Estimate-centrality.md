@@ -72,6 +72,6 @@ For more details on the available centrality metrics, check out the [Centrality 
 [k]: http://chart.apis.google.com/chart?cht=tx&chl=k
 [s_i]: http://chart.apis.google.com/chart?cht=tx&chl=s_i
 [NRdef]: http://chart.apis.google.com/chart?cht=tx&chl=N_R(g,D_i)=\sum_{j=1}^{N_s(g,D_i)}{N_R(s_j,D_i)}
-[gdef]: http://chart.apis.google.com/chart?cht=tx&chl=g=\{c,f_{s_1},l_{s_k}\}
+[gdef]: http://chart.apis.google.com/chart?cht=tx&chl=g=\left{c,f_{s_1},l_{s_k}\right}
 [D_n]: http://chart.apis.google.com/chart?cht=tx&chl=D_n
 [access]: http://chart.apis.google.com/chart?cht=tx&chl=\operatorname{accessibility}=A(w)=P(w,D_n)=\frac{N_R(w,D_n)}{N_R(D_n){\cdot}N_s(w,D_n)}
