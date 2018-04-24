@@ -4,6 +4,7 @@
         + [Cutsite domain](Cutsite-domain)
         + [Centrality metrics](Centrality-metrics)
     - [Compare ranks](Compare-ranks)
+        + [Distances](Distances)
 * [Installation](Install)
 * [Usage](Usage)
 * [Contributing](Contributing)
