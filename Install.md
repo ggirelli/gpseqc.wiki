@@ -1,13 +1,31 @@
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laudantium, eum nostrum architecto quasi eaque nisi sequi repellendus quaerat dignissimos a obcaecati culpa hic, earum odit. Dignissimos cupiditate recusandae voluptate pariatur.
 
 #### On Mac
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam dolores reprehenderit aut, facere maiores, excepturi ad. Odit eveniet modi dignissimos veniam quisquam, perferendis ad iure quam animi, eum facere, cupiditate.
+Since Mac computers are Unix-based, use the commands for Linux. But note that `python3` and `pip3` are required. If not available, install them using `brew install` ([homebrew](https://brew.sh/)).
 
 #### On Linux
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque aliquam quos omnis sunt iure provident facere debitis temporibus iste, porro corrupti maxime, ipsum laudantium quia doloribus voluptates aspernatur doloremque nulla.
+To **install**, run the following:
+
+```
+git clone http://github.com/ggirelli/gpseqc
+cd gpseqc
+sudo -H pip3 install .
+```
+
+To **uninstall** run the following from within the repository folder:
+
+```
+sudo -H pip3 uninstall gpseqc
+```
+
+To **update**, first uninstall, and then run the following from within the repository folder.
+
+```
+git pull
+sudo -H pip3 install .
+```
 
 #### On Windows
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odit laboriosam repudiandae veniam, maxime recusandae autem esse, velit quas non optio consectetur iure, vitae accusantium. Sapiente, voluptatum tempore odio veritatis nemo.
+We do not offer instructions for Windows setup, but the package, being Python3-pure, is compatible with the Microsoft OS. We warmly welcome any contribution regarding the proper instructions for this system! Check out our [contributing guidelines](https://ggirelli.github.io/gpseqc/contributing) for more details.
