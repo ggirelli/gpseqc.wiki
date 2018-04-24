@@ -30,7 +30,7 @@ Let's define a genomic region ![wdef] located on chromosome ![c] between the gen
 
 ![Pdef]
 
-where ![N_R(w,D_i)] is the number of de-duplicated reads mapping to ![w] in condition ![D_i], and ![N_s(w,D_i)] is the number of cutsites in ![w] in condition ![D_i] considered in the analysis (2.c).
+where ![N_R(w,D_i)] is the number of de-duplicated reads mapping to ![w] in condition ![D_i], and ![N_s(w,D_i)] is the number of cutsites in ![w] in condition ![D_i] considered in the analysis.
 
 In other words, we normalize the number of restriction events in a genomic region by the number of restriction events in the condition and the number of considered cutsites in the region itself; this makes ![P(w,D_i)] comparable across different regions and different conditions.
 

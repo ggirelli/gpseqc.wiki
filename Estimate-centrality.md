@@ -20,4 +20,4 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qui totam temporibus i
 
 ####  Centrality metrics
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rerum quasi quia quidem possimus, praesentium nemo in nulla sequi totam architecto eaque itaque quos error pariatur corporis numquam ullam deserunt ex.
+For more details on the available centrality metrics, check out the [Centrality metrics](Centrality-metrics) page.
