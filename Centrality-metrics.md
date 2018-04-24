@@ -125,11 +125,11 @@ We focus on the ![Dcv] between increasing conditions:
 [Cp2p]: http://chart.apis.google.com/chart?cht=tx&chl=C_{p2p}(w)=\frac{P(w,D_n)}{P(w,D_1)}
 [Cpf]: http://chart.apis.google.com/chart?cht=tx&chl=C_{pf}(w)=\sum_{i=2}^n{\frac{P(w,D_i)}{P(w,D_1)}}=\frac{\sum_{i=2}^n{P(w,D_{i})}}{P(w,D_{1})}
 [Cpg]: http://chart.apis.google.com/chart?cht=tx&chl=C_{pg}(w)=\sum_{i=2}^n{\frac{P(w,D_i)}{P(w,D_{i-1})}}
-[PC]: http://chart.apis.google.com/chart?cht=tx&chl=P_{c}(w,D_i)=\left\{\begin{array}{cc}P(w,D_i)&\operatorname{if}i=1\\P(w,D_i)+P_{c}(w,D_{i-1})&\operatorname{if}1<i<=n\\\end{array}\right.
+[PC]: http://mathurl.com/ycq2gxet.png
 [Ccr2p]: http://chart.apis.google.com/chart?cht=tx&chl=C_{cr2p}(w)=\frac{P_c(w,D_n)}{P_c(w,D_1)}
 [Ccrf]: http://chart.apis.google.com/chart?cht=tx&chl=C_{crf}(w)=\sum_{i=2}^n{\frac{P_c(w,D_i)}{P_c(w,D_1)}}=\frac{\sum_{i=2}^n{P_c(w,D_i)}}{P_c(w,D_1)}
 [Ccrg]: http://chart.apis.google.com/chart?cht=tx&chl=C_{crg}(w)=\sum_{i=2}^n{\frac{P_c(w,D_i)}{P_c(w,D_{i-1})}}
-[Pr]: http://chart.apis.google.com/chart?cht=tx&chl=P_{r}(w,D_i)=\left\{\begin{array}{cc}P(w,D_i)&\operatorname{if}i=1\\\frac{\sum_1^n{N_R(w,D_i)}}{\sum_1^n{\left[N_R(D_i){\cdot}N_s(w,D_i)\right]}}&\operatorname{if}1<i<=n\\\end{array}\right.
+[Pr]: http://mathurl.com/ycsu6tn3.png
 [Crc2p]: http://chart.apis.google.com/chart?cht=tx&chl=C_{rc2p}(w)=\frac{P_r(w,D_n)}{P_r(w,D_1)}
 [Crcf]: http://chart.apis.google.com/chart?cht=tx&chl=C_{rcf}(w)=\sum_{i=2}^n{\frac{P_r(w,D_i)}{P_r(w,D_1)}}=\frac{\sum_{i=2}^n{P_r(w,D_i)}}{P_r(w,D_1)}
 [Crcg]: http://chart.apis.google.com/chart?cht=tx&chl=C_{rcg}(w)=\sum_{i=2}^n{\frac{P_r(w,D_i)}{P_r(w,D_{i-1})}}
