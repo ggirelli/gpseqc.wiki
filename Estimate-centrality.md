@@ -1,10 +1,36 @@
-### Estimate centrality
+The worfklow behind `gpseqc_estimate` is the following:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit sed saepe hic, neque animi, a et ipsum ab totam voluptate placeat adipisci omnis doloremque pariatur! Nihil laboriosam quidem optio, similique!
+1. **Identify & sort chromosomes.**  
+Identifies chromosomes present in the current analysis and their size.
+2. **Generate bins.**  
+Generates a temporary bed file containing the bins.
+3. **Group cutsites (intersect).**  
+Intersects (with `bedtools`) an empty group bed file with the input ones. Performed only if grouping is requested (`-g`).
+4. **Normalize over last condition.**  
+Performes over-night normalization as described in 2.e.I, only if requested (`-n`).
+5. **Prepare cutsite domain.**  
+Prepares single/grouped-cutsite domains based on the selected approach (see 2.c).
+6. **Assign reads to bins (intersect).**  
+Intersects (with `bedtools`) the single/grouped (filtered) cutsites with the empty bins.
+7. **Calculate bin statistics.**  
+Calculates (with `datamash`) sum, mean, sample standard deviation and count of each bin.
+8. **Combine condition into a single table.**  
+Generates `combined` table, with chromosome, start, end, number of reads per condition, number of reads per bin, average reads per bin, sample standard deviation of number of reads per bin, number of considered cutsites per bin and condition ID.
+9. **Estimate centrality.**  
+Estimates centrality (with `gawk`).
+10. **Rank bins.**  
+Sorts estimates independently.
+11. **Write output.**  
+Writes output: `combined`, `estimated` and `ranked`.
 
 ####  Binning
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vitae aut voluptatibus, cum rem iste commodi temporibus in ut omnis distinctio fugit fuga natus, ipsam, laudantium iure nam aliquam perferendis illum.
+Centrality can be estimated for any kind of genomic regions, which for simplicity are defined in `gpseqc_estimate` as bins. These bins can be:
+
+* Chromosome-wide (default)
+* Sub-chromosome non-overlapping
+* Sub-chromosome overlapping
+* A custom set of bins (be careful not to use bins of different size)
 
 ####  Grouping
 

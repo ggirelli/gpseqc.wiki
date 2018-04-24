@@ -1,5 +1,3 @@
-### Usage
-
 #### Estimate centrality
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores vero dolor maxime error delectus veritatis magnam dicta ab ipsam illum, quod aperiam unde velit modi voluptatem magni voluptatibus animi soluta.

@@ -1,5 +1,3 @@
-### Compare ranks
-
 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laudantium, eum nostrum architecto quasi eaque nisi sequi repellendus quaerat dignissimos a obcaecati culpa hic, earum odit. Dignissimos cupiditate recusandae voluptate pariatur.
 
 #### How to interpret the output of gpseqc_compare

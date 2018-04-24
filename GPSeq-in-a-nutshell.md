@@ -1,5 +1,3 @@
-### GPSeq in a nutshell
-
 **GPSeq generates growing rings of digestion, as confirmed by super-resolution microscopy (STED). Here, we aim at estimating a genomic region's nuclear 3D position (relative to the nuclear center/lamina) through the combined analysis of sequencing data coming from multiple GPSeq conditions.**
 
 #### Introduction
