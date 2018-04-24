@@ -29,3 +29,7 @@ sudo -H pip3 install .
 #### On Windows
 
 We do not offer instructions for Windows setup, but the package, being Python3-pure, is compatible with the Microsoft OS. We warmly welcome any contribution regarding the proper instructions for this system! Check out our [contributing guidelines](https://ggirelli.github.io/gpseqc/contributing) for more details.
+
+### Got stuck?
+
+Did you encounter an issue or got stuck during installation? Let us know by opening a [new issue](https://github.com/ggirelli/gpseqc/issues), and we'll help you through the process.
