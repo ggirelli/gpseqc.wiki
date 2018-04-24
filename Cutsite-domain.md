@@ -2,7 +2,7 @@ We know that a GPSeq experiment comprises multiple conditions and that not all r
 
 Then, four different approaches can be applied, which consider different sets of cutsites. Each approach has different pros and cons. Choosing the appropriate approach is essential to estimating the centrality, as the set of considered cutsites can be considered as the domain of the analysis.
 
-#### 2.c.I Consider all genomic cutsites
+#### I) Consider all genomic cutsites
 
 When **all** genomic cutsites (![S_G]) are considered, then:
 
@@ -12,7 +12,7 @@ which is the number of genomic cutsites included in ![w]. Notice how in this cas
 
 While this approach uses the same domain for every condition, it includes a large number of empty cutsites. Including empty cutsites flattens the mean and variance of  ![N_R] to 0, rendering the variance-based metrics less effective in estimating centrality.
 
-#### 2.c.II Consider all cutsites restricted in the experiment
+#### II) Consider all cutsites restricted in the experiment
 
 When **all cutsites restricted in the experiment** are considered, then:
 
@@ -24,7 +24,7 @@ which is the number of cutsited included in ![w] that are restricted in at least
 
 Still, including empty cutsites flattens the mean and variance of  ![N_R] to 0, rendering the variance-based metrics less effective in estimating centrality.
 
-#### 2.c.III Consider all cutsites restricted in a condition
+#### III) Consider all cutsites restricted in a condition
 
 When **all restricted cutsites in a condition** are considered, then:
 
@@ -32,7 +32,7 @@ When **all restricted cutsites in a condition** are considered, then:
 
 This approach includes only the non-empty cutsites of each condition. This makes ![N_s] condition-dependent, as each condition has a different domain. While having different domain complicates comparing the conditions, disregarding empty sites allows to use the full power of variance-based metrics. 
 
-#### 2.c.IV Consider all cutsites restricted in all conditions
+#### IV) Consider all cutsites restricted in all conditions
 
 When **all cutsites restricted in all conditions** are considered, then:
 
