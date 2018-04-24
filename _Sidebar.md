@@ -1,6 +1,7 @@
 * [Introduction](Home)
 * [Background](GPSeq-in-a-nutshell)
     - [Estimate centrality](Estimate-centrality)
+        + [Cutsite domain](Cutsite-domain)
         + [Centrality metrics](Centrality-metrics)
     - [Compare ranks](Compare-ranks)
 * [Installation](Install)
