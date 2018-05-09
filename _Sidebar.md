@@ -7,6 +7,7 @@
         + [Distances](Distances)
 * [Installation](Install)
 * [Usage](Usage)
+* [Known issues](Known-issues)
 * [Contributing](Contributing)
     - [Contributing Guidelines](https://ggirelli.github.io/gpseqc/contributing)
     - [Code of conduct](https://ggirelli.github.io/gpseqc/code_of_conduct)
