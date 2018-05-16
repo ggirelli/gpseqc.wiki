@@ -72,6 +72,6 @@ Where:
 [K]: http://chart.apis.google.com/chart?cht=tx&chl=K
 [Kw]: http://chart.apis.google.com/chart?cht=tx&chl=K_W
 [Kdef]: http://chart.apis.google.com/chart?cht=tx&chl=K(\tau_1,\tau_2)=\sum_{i=1}^{N_1-1}{\sum_{j=i+1}^{N_1}\left[{\overline{K}_{i,j}(\tau_1,\tau_2)}\right]}
-[Kbar_def]: http://mathurl.com/ydfhqryw
+[Kbar_def]: http://mathurl.com/ydfhqryw.pmg
 
 <!-- http://chart.apis.google.com/chart?cht=tx&chl= -->
