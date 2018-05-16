@@ -77,8 +77,8 @@ Another way to take into account both weights and order is to use the Earth Move
 
 ## References
 
-<sup>1</sup>: Chan, Timothy M., and Mihai Pătraşcu. "Counting inversions, offline orthogonal range counting, and related problems." Proceedings of the twenty-first annual ACM-SIAM symposium on Discrete Algorithms. Society for Industrial and Applied Mathematics, 2010.  
-<sup>2</sup>: Rubner, Yossi, and Carlo Tomasi. "The earth mover’s distance." Perceptual Metrics for Image Database Navigation. Springer, Boston, MA, 2001. 13-28.
+<sup>1</sup> Chan, Timothy M., and Mihai Pătraşcu. "Counting inversions, offline orthogonal range counting, and related problems." Proceedings of the twenty-first annual ACM-SIAM symposium on Discrete Algorithms. Society for Industrial and Applied Mathematics, 2010.  
+<sup>2</sup> Rubner, Yossi, and Carlo Tomasi. "The earth mover’s distance." Perceptual Metrics for Image Database Navigation. Springer, Boston, MA, 2001. 13-28.
 
 [N]: http://chart.apis.google.com/chart?cht=tx&chl=N
 [tau]: http://chart.apis.google.com/chart?cht=tx&chl=\tau
