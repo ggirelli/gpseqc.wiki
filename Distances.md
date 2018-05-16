@@ -25,7 +25,7 @@ A distance ![d] between two ranking ![tau1] and ![tau2], respectively of ![N_1] 
 
 ![d_exists]
 
-In this case, $$N_1 = N_2$$.
+In this case, ![eq_size].
 
 ### Kendall tau (![K]): consider only the order
 
@@ -59,11 +59,12 @@ In this case, $$N_1 = N_2$$.
 [Wfun_eq]: http://chart.apis.google.com/chart?cht=tx&chl=W(\tau)=\left\{w_i\mid{i}\in[1;N]\right\}
 [W_i_fun]: http://chart.apis.google.com/chart?cht=tx&chl=W_i(\tau)
 [d]: http://chart.apis.google.com/chart?cht=tx&chl=d
-[tau0]: http://chart.apis.google.com/chart?cht=tx&chl=\tau_1
-[tau1]: http://chart.apis.google.com/chart?cht=tx&chl=\tau_2
+[tau1]: http://chart.apis.google.com/chart?cht=tx&chl=\tau_1
+[tau2]: http://chart.apis.google.com/chart?cht=tx&chl=\tau_2
 [N_1]: http://chart.apis.google.com/chart?cht=tx&chl=N_1
 [N_2]: http://chart.apis.google.com/chart?cht=tx&chl=N_2
-[d_exists]: http://chart.apis.google.com/chart?cht=tx&chl=\exists{d(\tau_1,\tau_2)}\iff{L(\tau_1)}\cap{L(\tau_2)}=L(\tau_1)\cup{L(\tau_2)}
+[d_exists]: http://chart.apis.google.com/chart?cht=tx&chl=\exists{d(\tau_1,\tau_2)}\Leftrightarrow{L(\tau_1)}\cap{L(\tau_2)}=L(\tau_1)\cup{L(\tau_2)}
+[eq_size]: http://chart.apis.google.com/chart?cht=tx&chl=N_1=N_2
 [K]: http://chart.apis.google.com/chart?cht=tx&chl=K
 [Kw]: http://chart.apis.google.com/chart?cht=tx&chl=K_W
 
