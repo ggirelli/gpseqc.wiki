@@ -142,6 +142,6 @@ Which recapitulates how each possible swap is considered only once, <u>WHILE</u>
 [Kbar_def]: http://mathurl.com/ydfhqryw.png
 [0]: http://chart.apis.google.com/chart?cht=tx&chl=0
 [Dn_def]: http://chart.apis.google.com/chart?cht=tx&chl=D_n(\tau)=\sum_{i=1}^{N-1}\sum_{j=i+1}^{N}{\mid{W_j}(\tau)-W_i(\tau)\mid}
-[Kw_def]: http://chart.apis.google.com/chart?cht=tx&chl=K_W(\tau_1,\tau_2)=\frac{1}{2}·\sum_{i=1}^{N-1}\sum_{j=i+1}^{N}\left[{\overline{K}_{i,j}(\tau_1,\tau_2)·\left(\frac{\mid{W_i(\tau_1)-W_j(\tau_1)}\mid}{D_n(\tau_1)}+\frac{\mid{W_{J(i)}(\tau_2)-W_{J(j)}(\tau_2)}\mid}{D_n(\tau_2)}\right)}\right]
+[Kw_def]: http://chart.apis.google.com/chart?cht=tx&chl=K_W(\tau_1,\tau_2)=\frac{1}{2}\cdot\sum_{i=1}^{N-1}\sum_{j=i+1}^{N}\left[{\overline{K}_{i,j}(\tau_1,\tau_2)\cdot\left(\frac{\mid{W_i(\tau_1)-W_j(\tau_1)}\mid}{D_n(\tau_1)}+\frac{\mid{W_{J(i)}(\tau_2)-W_{J(j)}(\tau_2)}\mid}{D_n(\tau_2)}\right)}\right]
 
 <!-- http://chart.apis.google.com/chart?cht=tx&chl= -->
