@@ -1,4 +1,4 @@
-It is also important to notice that our aim is to produce an *estimate*, not a *metric*. A metric has to have specific mathematical characteristics that are not in the scope of the current study. The estimates can be seen as an approximated distance of a genomic region from the nucleus center, but do not provide information on inter-region distances.
+> It is also important to notice that our aim is to produce an *estimate*, not a *metric*. A metric has to have specific mathematical characteristics that are not in the scope of the current study. The estimates can be seen as an approximated distance of a genomic region from the nucleus center, but do not provide information on inter-region distances.
 
 Different approaches can be used to estimate centrality by analyzing GPSeq sequencing data (b-c) and combining the conditions of an experiment (a).
 
