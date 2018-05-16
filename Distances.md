@@ -53,52 +53,17 @@ Then, we can use it for normalizing:
 
 Also, given that:
 
-$$
+![range_demo_1]
 
-\frac{1}{2} ·
-\sum_{i=1}^{N-1} \sum_{j=i+1}^{N}
-\left[{
+![range_demo_2]
 
-\overline{K}_{i,j}(\tau_1,\tau_2) · 
-\left(
-    \frac{| W_i(\tau_1) - W_j(\tau_1) |}{D_n(\tau_1)} +
-    \frac{| W_{J(i)}(\tau_2) - W_{J(j)}(\tau_2) |}{D_n(\tau_2)}
-\right)
-
-}\right] =
-
-$$
-
-$$
-
-\frac{1}{2} ·
-\left[{
-
-\overline{K}_{i,j}(\tau_1,\tau_2) · 
-\left(
-    \frac{\sum_{i=1}^{N-1} \sum_{j=i+1}^{N} | W_i(\tau_1) - W_j(\tau_1) |}{D_n(\tau_1)} +
-    \frac{\sum_{i=1}^{N-1} \sum_{j=i+1}^{N} | W_{J(i)}(\tau_2) - W_{J(j)}(\tau_2) |}{D_n(\tau_2)}
-\right)
-
-}\right]
-
-$$
-
-$$
-
-= \frac{1}{2} \left[\frac{D_n(\tau_1)}{D_n(\tau_1)} + \frac{D_n(\tau_2)}{D_n(\tau_2)}\right] = \frac{1}{2} \left[1 + 1 \right] = \frac{2}{2} = 1
-
-$$
+![range_demo_3]
 
 Then:
 
-$$
+![Kw_range]
 
-0 \leq K_W'' \leq 1
-
-$$
-
-Please, note that if $$D_n(\tau_1) = 0 \vee D_n(\tau_2) = 0$$, then the weight difference will always be null $$\left( W_i - W_j = 0 \forall i,j \in [1; N] \right)$$ and so the calculated distance ($$K_W''(\tau_1, \tau_2)=0$$). In such cases, please use the normal Kendall tau distance ($$K$$) instead of the weighted one.
+Please, note that if ![no_weight_diff], then the weight difference will always be null ![no_weight_diff_2] and so the calculated distance ($$K_W''(\tau_1, \tau_2)=0$$). In such cases, please use the normal Kendall tau distance ($$K$$) instead of the weighted one.
 
 The sum of the absolute value of the pair-wise difference of rank $$\tau$$ can also be defined based the distance of adjacent elements:
 
@@ -142,6 +107,12 @@ Which recapitulates how each possible swap is considered only once, <u>WHILE</u>
 [Kbar_def]: http://mathurl.com/ydfhqryw.png
 [0]: http://chart.apis.google.com/chart?cht=tx&chl=0
 [Dn_def]: http://chart.apis.google.com/chart?cht=tx&chl=D_n(\tau)=\sum_{i=1}^{N-1}\sum_{j=i+1}^{N}{\mid{W_j}(\tau)-W_i(\tau)\mid}
-[Kw_def]: http://chart.apis.google.com/chart?cht=tx&chl=K_W(\tau_1,\tau_2)=\frac{1}{2}\cdot\sum_{i=1}^{N-1}\sum_{j=i+1}^{N}\left[{\overline{K}_{i,j}(\tau_1,\tau_2)\cdot\left(\frac{\mid{W_i(\tau_1)-W_j(\tau_1)}\mid}{D_n(\tau_1)}+\frac{\mid{W_{J(i)}(\tau_2)-W_{J(j)}(\tau_2)}\mid}{D_n(\tau_2)}\right)}\right]
+[Kw_def]: http://mathurl.com/yd8pyuac.png
+[range_demo_1]: http://mathurl.com/y7f57qhm.png
+[range_demo_2]: http://mathurl.com/y7jnwmhb.png
+[range_demo_3]: http://mathurl.com/y927c5q6.png
+[Kw_range]: http://chart.apis.google.com/chart?cht=tx&chl=0\leq{K_W}\leq{1}
+[no_weight_diff]: http://chart.apis.google.com/chart?cht=tx&chl=D_n(\tau_1)=0\vee{D_n(\tau_2)}=0
+[no_weight_diff_2]: http://chart.apis.google.com/chart?cht=tx&chl=\left\(W_i-W_j=0\forall{i,j}\in[1;N]\right\)
 
 <!-- http://chart.apis.google.com/chart?cht=tx&chl= -->
