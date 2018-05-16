@@ -72,6 +72,6 @@ Where:
 [K]: http://chart.apis.google.com/chart?cht=tx&chl=K
 [Kw]: http://chart.apis.google.com/chart?cht=tx&chl=K_W
 [Kdef]: http://chart.apis.google.com/chart?cht=tx&chl=K(\tau_1,\tau_2)=\sum_{i=1}^{N_1-1}{\sum_{j=i+1}^{N_1}\left[{\overline{K}_{i,j}(\tau_1,\tau_2)}\right]}
-[Kbar_def]: http://chart.apis.google.com/chart?cht=tx&chl=\overline{K}_{i,j}(\tau_1,\tau_2)=\left\{\begin{array}{cc}1&\operatorname{if\quad}I(L_i(\tau_1),\tau_2)\gt{I}(L_j(\tau_1),\tau_2)\\0&\operatorname{if\quad}I(L_i(\tau_1),\tau_2)\le{I}(L_j(\tau_1),\tau_2)\\\end{array}\right
+[Kbar_def]: http://mathurl.com/ydfhqryw
 
 <!-- http://chart.apis.google.com/chart?cht=tx&chl= -->
