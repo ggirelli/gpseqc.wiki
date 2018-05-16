@@ -1,5 +1,5 @@
 * How to: [estimate centrality](#estimate-centrality)
-* How to: [compare rankgs](#compare-ranks)
+* How to: [compare ranks](#compare-ranks)
 
 ## Estimate centrality
 
