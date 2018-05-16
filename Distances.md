@@ -63,11 +63,11 @@ Then:
 
 ![Kw_range]
 
-Please, note that if ![no_weight_diff], then the weight difference will always be null ![no_weight_diff_2] and so the calculated distance ($$K_W''(\tau_1, \tau_2)=0$$). In such cases, please use the normal Kendall tau distance ($$K$$) instead of the weighted one.
+Please, note that if ![no_weight_diff], then the weight difference will always be null ![no_weight_diff_2] and so the calculated distance (![Kw_null]). In such cases, please use the normal Kendall tau distance (![K]) instead of the weighted one.
 
-The sum of the absolute value of the pair-wise difference of rank $$\tau$$ can also be defined based the distance of adjacent elements:
+The sum of the absolute value of the pair-wise difference of rank ![tau] can also be defined based the distance of adjacent elements:
 
-$$D_n(\tau) = \sum_{i=1}^{N-1} \sum_{j=i+1}^{N} {| W_j(\tau) - W_i(\tau) |} = \sum_{i=2}{N} \left[ \left| W_i - W_{i-1}\right| · (N-i+1)(i-1) \right]$$
+![Dn_adjacent]
 
 Which recapitulates how each possible swap is considered only once, <u>WHILE</u> the distance between adjacent items is considered more (higher weight) for central items than for extreme ones.
 
@@ -114,5 +114,5 @@ Which recapitulates how each possible swap is considered only once, <u>WHILE</u>
 [Kw_range]: http://chart.apis.google.com/chart?cht=tx&chl=0\leq{K_W}\leq{1}
 [no_weight_diff]: http://chart.apis.google.com/chart?cht=tx&chl=D_n(\tau_1)=0\vee{D_n(\tau_2)}=0
 [no_weight_diff_2]: http://chart.apis.google.com/chart?cht=tx&chl=\left\(W_i-W_j=0\forall{i,j}\in[1;N]\right\)
-
-<!-- http://chart.apis.google.com/chart?cht=tx&chl= -->
+[Kw_null]: http://chart.apis.google.com/chart?cht=tx&chl=K_W(\tau_1,\tau_2)=0
+[Dn_adjacent]: http://mathurl.com/y767u3vf.png
