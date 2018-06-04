@@ -41,6 +41,9 @@ To change the cutsites considered in the analysis, use the `-c` option and selec
 - `-e` to specify a list of metrics **not** to be calculated.
 - `-i` to specify the **only** metrics that should be calculated.
 - `-T` to provide the path to the temporary folder. If the temporary folder is located on a solid state drive the pipeline will take shorter times than with normal drives.
+- `-O` to select the outlier detection method. By default, only outliers common to all the provided bed files are removed.
+- `-k` to turn off the outlier detection/filter.
+- `-a` to remove all outliers from each bed file, not only the common ones.
 
 ## Compare ranks
 
