@@ -2,7 +2,7 @@ The worfklow behind `gpseqc_estimate` is the following:
 
 1. **Identify & sort chromosomes.**  
 Identifies chromosomes present in the current analysis and their size.
-2. **Remove outliers**
+2. **Remove outliers.**
 2. **Generate bins.**  
 Generates a temporary bed file containing the bins.
 3. **Group cutsites (intersect).**  
