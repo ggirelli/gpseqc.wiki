@@ -24,6 +24,13 @@ If you do not sequence with deep coverage, it is advisable to group the reads in
 
 Use the `-n` option to automatically normalize over the last condition (expected to be at least over-night, i.e., assumed to approximate accessibility).
 
+#### Outlier removal
+
+Use the `-O` flag to specify the outlier detection method: `Z` (Z-score), `t` (t-student, as Z*sqrt(n-2)/sqrt(n-1-Z^2)), `chi2` (chi-square, as Z^2, default), `IQR` or `MAD`. Specify the significance level with `-a` (default 0.01) or the limit, for the `IQR` mode only, with `-L` (default: 1.5). Other flags:
+
+- `-k` to turn off the outlier detection/filter.
+- `-C` to remove only outliers common to all bed files, not all outliers.
+
 #### Which cutsites to consider? (cutsite domain)
 
 To change the cutsites considered in the analysis, use the `-c` option and select one of the following:
@@ -42,8 +49,6 @@ To change the cutsites considered in the analysis, use the `-c` option and selec
 - `-i` to specify the **only** metrics that should be calculated.
 - `-T` to provide the path to the temporary folder. If the temporary folder is located on a solid state drive the pipeline will take shorter times than with normal drives.
 - `-O` to select the outlier detection method. By default, only outliers common to all the provided bed files are removed.
-- `-k` to turn off the outlier detection/filter.
-- `-a` to remove all outliers from each bed file, not only the common ones.
 
 ## Compare ranks
 
