@@ -13,7 +13,7 @@ cd gpseqc
 sudo -H pip3 install .
 ```
 
-To **test** your installation, run: `pytest --pyargs gpseqc`.
+To **test** your installation, run: `pytest-3 --pyargs gpseqc`. Did the test fail? Let us know by opening a [new issue](https://github.com/ggirelli/gpseqc/issues), and we'll help you fix the issue.
 
 To **uninstall** run the following from within the repository folder:
 
@@ -26,6 +26,18 @@ To **update**, first uninstall, and then run the following from within the repos
 ```
 git pull
 sudo -H pip3 install .
+```
+
+### Additional dependencies
+
+Most of the required dependencies are automatically install by `pip3`. Still, some require some manual steps. Specifically, `gpseqc` requires the following packages:
+
+* `tkinter`
+
+That on Ubuntu can be easily installed with:
+
+```bash
+sudo apt install python3-tk
 ```
 
 #### On Windows
