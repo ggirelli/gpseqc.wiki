@@ -52,7 +52,7 @@ To change the cutsites considered in the analysis, use the `-c` option and selec
 
 ## Compare ranks
 
-The `gpseqc_compare` script allows to compare different regional centrality ranks. Run `gpseqc_estimate -h` for more details.
+The `gpseqc_compare` script allows to compare different regional centrality ranks. Run `gpseqc_compare -h` for more details.
 
 #### Minimum options
 
