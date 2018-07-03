@@ -1,1 +1,1 @@
-`GPSeqC` is published under the MIT License - Copyright (c) 2017-18 Gabriele Girelli
+`GPSeqC v2.0.2` is published under the MIT License - Copyright (c) 2017-18 Gabriele Girelli
