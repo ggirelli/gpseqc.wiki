@@ -33,7 +33,7 @@ Use the `-O` flag to specify the outlier detection method: `Z` (Z-score), `t` (t
 
 #### Masking input/output
 
-It is possible to mask both input or output. To mask the input bed files, use the `-m` option to provide a bed file with the regions to be masked. To mask the output files, provide a similar bed file with the `-M` option.
+It is possible to mask both input or output. To mask the input bed files, use the `-m` option to provide a bed file with the regions to be masked. To mask the output files, provide a similar bed file with the `-M` option. In the latter case, the mask is applied only to the `estimated.*.tsv` and `ranked.*.tsv` output files, not to the `combined.*.tsv` one.
 
 #### Which cutsites to consider? (cutsite domain)
 
