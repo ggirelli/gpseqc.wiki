@@ -2,26 +2,27 @@ The worfklow behind `gpseqc_estimate` is the following:
 
 1. **Identify & sort chromosomes.**  
 Identifies chromosomes present in the current analysis and their size.
-2. **Remove outliers.**
-2. **Generate bins.**  
+2. **Remove outliers and mask input bed files.**
+3. **Generate bins.**  
 Generates a temporary bed file containing the bins.
-3. **Group cutsites (intersect).**  
+4. **Group cutsites (intersect).**  
 Intersects (with `bedtools`) an empty group bed file with the input ones. Performed only if grouping is requested (`-g`).
-4. **Normalize over last condition.**  
+5. **Normalize over last condition.**  
 Performes over-night normalization as described in 2.e.I, only if requested (`-n`).
-5. **Prepare cutsite domain.**  
+6. **Prepare cutsite domain.**  
 Prepares single/grouped-cutsite domains based on the selected approach (see 2.c).
-6. **Assign reads to bins (intersect).**  
+7. **Assign reads to bins (intersect).**  
 Intersects (with `bedtools`) the single/grouped (filtered) cutsites with the empty bins.
-7. **Calculate bin statistics.**  
+8. **Calculate bin statistics.**  
 Calculates (with `datamash`) sum, mean, sample standard deviation and count of each bin.
-8. **Combine condition into a single table.**  
+9. **Combine condition into a single table.**  
 Generates `combined` table, with chromosome, start, end, number of reads per condition, number of reads per bin, average reads per bin, sample standard deviation of number of reads per bin, number of considered cutsites per bin and condition ID.
-9. **Estimate centrality.**  
+10. **Estimate centrality.**  
 Estimates centrality (with `gawk`).
-10. **Rank bins.**  
+11. **Mask centrality track.**
+12. **Rank bins.**  
 Sorts estimates independently.
-11. **Write output.**  
+13. **Write output.**  
 Writes output: `combined`, `estimated` and `ranked`.
 
 ####  Binning

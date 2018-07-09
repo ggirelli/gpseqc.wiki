@@ -31,6 +31,10 @@ Use the `-O` flag to specify the outlier detection method: `Z` (Z-score), `t` (t
 - `-k` to turn off the outlier detection/filter.
 - `-C` to remove only outliers common to all bed files, not all outliers.
 
+#### Masking input/output
+
+It is possible to mask both input or output. To mask the input bed files, use the `-m` option to provide a bed file with the regions to be masked. To mask the output files, provide a similar bed file with the `-M` option.
+
 #### Which cutsites to consider? (cutsite domain)
 
 To change the cutsites considered in the analysis, use the `-c` option and select one of the following:
