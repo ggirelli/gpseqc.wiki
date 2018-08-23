@@ -1,4 +1,4 @@
-The `gpseqc_estimate` script allows to estimate regional nuclear centrality based on a multi-condition GPSeq experiment. Run `gpseqc_estimate -h` for more details.
+The `gpseqc_estimate` script allows to estimate regional nuclear centrality based on a multi-condition GPSeq experiment. Run `gpseqc_estimate -h` for more details on the parameters, and `gpseqc_estimate -H` for a more readable description of the pipeline.
 
 #### Minimum options
 
@@ -21,14 +21,16 @@ Use the `-n` option to automatically normalize over the last condition (expected
 
 #### Outlier removal
 
-Use the `-O` flag to specify the outlier detection method: `Z` (Z-score), `t` (t-student, as Z*sqrt(n-2)/sqrt(n-1-Z^2)), `chi2` (chi-square, as Z^2, default), `IQR` or `MAD`. Specify the significance level with `-a` (default 0.01) or the limit, for the `IQR` mode only, with `-L` (default: 1.5). Other flags:
+Outliers (cutsites with an abnormal number of unique reads) in the input bed files can be automatically removed.
+
+Use the `--bed-outlier` flag to specify the outlier detection method: `Z` (Z-score), `t` (t-student, as Z*sqrt(n-2)/sqrt(n-1-Z^2)), `chi2` (chi-square, as Z^2, default), `IQR` or `MAD`. Specify the significance level with `--bed-alpha` (default 0.01) or the limit, for the `IQR` mode only, with `--bed-lim` (default: 1.5). Other flags:
 
 - `-k` to turn off the outlier detection/filter.
 - `-C` to remove only outliers common to all bed files, not all outliers.
 
 #### Masking input/output
 
-It is possible to mask both input or output. To mask the input bed files, use the `-m` option to provide a bed file with the regions to be masked. To mask the output files, provide a similar bed file with the `-M` option. In the latter case, the mask is applied only to the `estimated.*.tsv` and `ranked.*.tsv` output files, not to the `combined.*.tsv` one.
+It is possible to mask both input or output. To mask the input bed files, use the `-m` option to provide a bed file with the regions to be masked. To mask the output files, provide a similar bed file with the `-M` option. In the latter case, the mask is applied only to the `estimated.*.tsv`, `ranked.*.tsv` and `rescaled.*.tsv` output files, not to the `combined.*.tsv` one.
 
 #### Which cutsites to consider? (cutsite domain)
 
