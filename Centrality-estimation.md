@@ -22,7 +22,8 @@ Estimates centrality (with `gawk`).
 11. **Mask centrality track.**
 12. **Rank bins.**  
 Sorts estimates independently.
-13. **Write output.**  
+13. **Rescale centrality scores.**
+14. **Write output.**  
 Writes output: `combined`, `estimated` and `ranked`.
 
 ####  Binning
