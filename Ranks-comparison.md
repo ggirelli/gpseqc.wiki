@@ -24,13 +24,3 @@ More details on the distances and how to choose at the [Distances](Distances) pa
 The random distribution is used to calculate a **p-value** of the original distance, which gives the probability of having a more extreme (similar or different) rank when randomly shuffling the ranks.
 
 To obtain a proper **p-value**, the size of the sample used to build the random distribution must be large enough. You can change it with the `-n` (or `--niter`) option, which is 5000 by default.
-
-## How to interpret the output of `gpseqc_compare`
-
-The following files are created when running comparing two rankings:
-
-* **norm.rank_cmp.pdf**: one page per pair of scores, showing the histogram of distances calculated on shuffled ranks in orange, the actual distance as a vertical dashed red line, and 0.05 and 0.01 as solid vertical light-blue and blue lines, respectively.
-* **dist.rank_cmp.pdf**, **pval.rank_cmp.pdf**: two heatmaps, respectively with the calculated distances/p-values.
-* **dist.rank_cmp.tsv**, **pval.rank_cmp.tsv**: two tables, respectively with the calculated distances/p-values.
-* **output.rank_cmp.pickle**: a compressed Python object containing a number of intermediate results, for advanced users and debugging purposes only.
-* **settings.rank_cmp.txt**: the settings of the comparison, useful when reporting bugs.

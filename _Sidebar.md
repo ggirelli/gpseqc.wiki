@@ -9,6 +9,7 @@
 * [Usage](Usage)
     - [Estimate centrality](Estimate-centrality)
     - [Compare ranks](Compare-ranks)
+    - [`gpsqec_compare` output](gpseqc_compare-output)
 * [Known issues](Known-issues)
 * [Contributing](Contributing)
     - [Contributing Guidelines](https://ggirelli.github.io/gpseqc/contributing)

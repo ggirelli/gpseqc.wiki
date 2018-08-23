@@ -6,5 +6,5 @@
 
 ## Description of output files
 
-* [`gpseqc_estimate`]
-* [`gpseqc_compare`]
+* [`gpseqc_estimate`](gpseqc_estimate-output)
+* [`gpsqec_compare`](gpseqc_compare-output)
