@@ -10,7 +10,7 @@ When **all** genomic cutsites (![S_G]) are considered, then:
 
 which is the number of genomic cutsites included in ![w]. Notice how in this case ![N_s] is independent of the considered condition.
 
-While this approach uses the same domain for every condition, it includes a large number of empty cutsites. Including empty cutsites flattens the mean and variance of  ![N_R] to 0, rendering the variance-based metrics less effective in estimating centrality.
+While this approach uses the same domain for every condition, it includes a large number of empty cutsites. Including empty cutsites flattens the mean and variance of  ![N_R] to 0, rendering the variance-based scores less effective in estimating centrality.
 
 #### II) Consider all cutsites restricted in the experiment
 
@@ -22,7 +22,7 @@ which is the number of cutsited included in ![w] that are restricted in at least
 
 ![SUdef]
 
-Still, including empty cutsites flattens the mean and variance of  ![N_R] to 0, rendering the variance-based metrics less effective in estimating centrality.
+Still, including empty cutsites flattens the mean and variance of  ![N_R] to 0, rendering the variance-based scores less effective in estimating centrality.
 
 #### III) Consider all cutsites restricted in a condition
 
@@ -30,7 +30,7 @@ When **all restricted cutsites in a condition** are considered, then:
 
 ![NSdef3]
 
-This approach includes only the non-empty cutsites of each condition. This makes ![N_s] condition-dependent, as each condition has a different domain. While having different domain complicates comparing the conditions, disregarding empty sites allows to use the full power of variance-based metrics. 
+This approach includes only the non-empty cutsites of each condition. This makes ![N_s] condition-dependent, as each condition has a different domain. While having different domain complicates comparing the conditions, disregarding empty sites allows to use the full power of variance-based scores. 
 
 #### IV) Consider all cutsites restricted in all conditions
 
