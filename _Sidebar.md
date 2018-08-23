@@ -8,7 +8,7 @@
 * [Installation](Install)
 * [Usage](Usage)
     - [Estimate centrality](Estimate-centrality)
-    - [Compare rankings](Compare rankings)
+    - [Compare rankings](Compare-rankings)
 * [Known issues](Known-issues)
 * [Contributing](Contributing)
     - [Contributing Guidelines](https://ggirelli.github.io/gpseqc/contributing)
