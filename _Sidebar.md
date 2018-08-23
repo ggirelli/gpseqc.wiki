@@ -6,11 +6,12 @@
     - [Ranks comparison](Ranks-comparison)
         + [Distances](Distances)
 * [Installation](Install)
-* [Usage](Usage)
+* Usage
     - [Estimate centrality](Estimate-centrality)
-        + [`gpsqec_estimate` output](gpseqc_estimate-output)
     - [Compare ranks](Compare-ranks)
-        + [`gpsqec_compare` output](gpseqc_compare-output)
+* Output
+    - [`gpsqec_estimate`](gpseqc_estimate-output)
+    - [`gpsqec_compare`](gpseqc_compare-output)
 * [Known issues](Known-issues)
 * [Contributing](Contributing)
     - [Contributing Guidelines](https://ggirelli.github.io/gpseqc/contributing)

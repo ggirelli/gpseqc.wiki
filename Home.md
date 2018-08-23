@@ -15,6 +15,11 @@ Use the sidebar on the right to navigate `gpseqc` docs!
 * **[Introduction](Home)** to go back to this page.
 * **[Background](GPSeq-in-a-nutshell)** contains the mathematical background of the pipeline.
 * **[Installation](Install)** for how to setup and maintain the pipeline on your local computer.
-* **[Usage](Usage)** for instructions on how to run the scripts included in `gpseqc`.**
+* **Usage** subpages for instructions on how to run the scripts included in `gpseqc`.**
+    - [Estimate centrality](Estimate-centrality) for `gpseqc_estimate`.
+    - [Compare ranks](Compare-ranks) for `gpseqc_compare.`
+* **Output** subpages for details on the scripts output.
+    - [`gpsqec_estimate`](gpseqc_estimate-output)
+    - [`gpsqec_compare`](gpseqc_compare-output)
 * **[Known issues](Known-issues)** recapitulates previously reported bugs that have not been fixed yet or won't be fixed as not due to `gpseqc` code itself.
 * **[Contributing](Contributing)** on how to contribute to `gpseqc`.
