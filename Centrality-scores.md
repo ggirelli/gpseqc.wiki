@@ -18,7 +18,7 @@ Centrality estimates can be defined based on the [probability of restriction](GP
 
 #### b.I) Probability of restriction (![p])
 
-Reasoning that a central chromosome should have more reads in higher conditions compared to the initial one, we can estimate centrality of the region ![w] as the ratio betwen the probability of restriction of two conditions.
+Reasoning that a central chromosome should have more reads in higher conditions compared to the initial one, we can estimate centrality of the region ![w] as the ratio between the probability of restriction of two conditions.
 
 ![Cp2p]
 
